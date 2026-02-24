@@ -1,0 +1,14 @@
+/home/kevin/Escritorio/C# Primeros pasos/MiPrmerProyecto/bin/Debug/net10.0/MiPrmerProyecto
+/home/kevin/Escritorio/C# Primeros pasos/MiPrmerProyecto/bin/Debug/net10.0/MiPrmerProyecto.deps.json
+/home/kevin/Escritorio/C# Primeros pasos/MiPrmerProyecto/bin/Debug/net10.0/MiPrmerProyecto.runtimeconfig.json
+/home/kevin/Escritorio/C# Primeros pasos/MiPrmerProyecto/bin/Debug/net10.0/MiPrmerProyecto.dll
+/home/kevin/Escritorio/C# Primeros pasos/MiPrmerProyecto/bin/Debug/net10.0/MiPrmerProyecto.pdb
+/home/kevin/Escritorio/C# Primeros pasos/MiPrmerProyecto/obj/Debug/net10.0/MiPrmerProyecto.GeneratedMSBuildEditorConfig.editorconfig
+/home/kevin/Escritorio/C# Primeros pasos/MiPrmerProyecto/obj/Debug/net10.0/MiPrmerProyecto.AssemblyInfoInputs.cache
+/home/kevin/Escritorio/C# Primeros pasos/MiPrmerProyecto/obj/Debug/net10.0/MiPrmerProyecto.AssemblyInfo.cs
+/home/kevin/Escritorio/C# Primeros pasos/MiPrmerProyecto/obj/Debug/net10.0/MiPrmerProyecto.csproj.CoreCompileInputs.cache
+/home/kevin/Escritorio/C# Primeros pasos/MiPrmerProyecto/obj/Debug/net10.0/MiPrmerProyecto.dll
+/home/kevin/Escritorio/C# Primeros pasos/MiPrmerProyecto/obj/Debug/net10.0/refint/MiPrmerProyecto.dll
+/home/kevin/Escritorio/C# Primeros pasos/MiPrmerProyecto/obj/Debug/net10.0/MiPrmerProyecto.pdb
+/home/kevin/Escritorio/C# Primeros pasos/MiPrmerProyecto/obj/Debug/net10.0/MiPrmerProyecto.genruntimeconfig.cache
+/home/kevin/Escritorio/C# Primeros pasos/MiPrmerProyecto/obj/Debug/net10.0/ref/MiPrmerProyecto.dll
